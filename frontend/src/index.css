@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
 
 body {
     margin: 0;
@@ -12,8 +12,8 @@ body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     scroll-behavior: smooth;
-    background: #0a0a0f;
-    color: #ffffff;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #374151;
 }
 
 code {
@@ -23,85 +23,116 @@ code {
 
 @layer base {
   :root {
-        /* Cyberpunk Color Palette */
-        --cyber-primary: #00d4ff;        /* Neon cyan */
-        --cyber-secondary: #ff0080;      /* Hot pink */
-        --cyber-accent: #00ff88;         /* Neon green */
-        --cyber-purple: #8b5cf6;         /* Electric purple */
-        --cyber-blue: #3b82f6;           /* Electric blue */
-        --cyber-pink: #ec4899;           /* Neon pink */
-        --cyber-yellow: #fbbf24;         /* Electric yellow */
+        /* Glassmorphic Color Palette */
+        --glass-primary: rgba(255, 255, 255, 0.25);
+        --glass-secondary: rgba(255, 255, 255, 0.15);
+        --glass-accent: rgba(99, 102, 241, 0.8);  /* Indigo */
+        --glass-accent-light: rgba(99, 102, 241, 0.6);
+        --glass-pink: rgba(236, 72, 153, 0.8);   /* Pink */
+        --glass-blue: rgba(59, 130, 246, 0.8);   /* Blue */
+        --glass-purple: rgba(139, 92, 246, 0.8); /* Purple */
+        --glass-green: rgba(34, 197, 94, 0.8);   /* Green */
+        --glass-orange: rgba(249, 115, 22, 0.8); /* Orange */
         
-        /* Dark Backgrounds */
-        --cyber-dark: #0a0a0f;           /* Deep dark */
-        --cyber-dark-light: #1a1a2e;    /* Lighter dark */
-        --cyber-dark-accent: #16213e;    /* Blue-tinted dark */
+        /* Background Colors */
+        --glass-bg-primary: rgba(255, 255, 255, 0.1);
+        --glass-bg-secondary: rgba(255, 255, 255, 0.05);
+        --glass-bg-card: rgba(255, 255, 255, 0.2);
         
         /* Text Colors */
-        --cyber-text-primary: #ffffff;   /* Pure white */
-        --cyber-text-secondary: #a1a1aa; /* Gray text */
-        --cyber-text-muted: #6b7280;     /* Muted text */
+        --glass-text-primary: #1f2937;    /* Dark gray */
+        --glass-text-secondary: #6b7280;  /* Medium gray */
+        --glass-text-light: #ffffff;      /* White */
+        --glass-text-muted: #9ca3af;      /* Light gray */
         
-        /* Glow Effects */
-        --glow-primary: 0 0 20px var(--cyber-primary);
-        --glow-secondary: 0 0 20px var(--cyber-secondary);
-        --glow-accent: 0 0 20px var(--cyber-accent);
+        /* Border Colors */
+        --glass-border: rgba(255, 255, 255, 0.3);
+        --glass-border-light: rgba(255, 255, 255, 0.2);
         
         /* Shadcn Variables */
-        --background: 220 27% 6%;
-        --foreground: 0 0% 98%;
-        --card: 220 27% 8%;
-        --card-foreground: 0 0% 98%;
-        --popover: 220 27% 8%;
-        --popover-foreground: 0 0% 98%;
-        --primary: 195 100% 50%;
-        --primary-foreground: 220 27% 6%;
-        --secondary: 220 17% 15%;
-        --secondary-foreground: 0 0% 98%;
-        --muted: 220 17% 15%;
-        --muted-foreground: 0 0% 63%;
-        --accent: 142 100% 56%;
-        --accent-foreground: 220 27% 6%;
-        --destructive: 0 62.8% 30.6%;
-        --destructive-foreground: 0 0% 98%;
-        --border: 220 17% 20%;
-        --input: 220 17% 15%;
-        --ring: 195 100% 50%;
-        --radius: 0.5rem;
+        --background: 0 0% 100%;
+        --foreground: 222.2 84% 4.9%;
+        --card: 0 0% 100%;
+        --card-foreground: 222.2 84% 4.9%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 222.2 84% 4.9%;
+        --primary: 221.2 83.2% 53.3%;
+        --primary-foreground: 210 40% 98%;
+        --secondary: 210 40% 96%;
+        --secondary-foreground: 222.2 84% 4.9%;
+        --muted: 210 40% 96%;
+        --muted-foreground: 215.4 16.3% 46.9%;
+        --accent: 210 40% 96%;
+        --accent-foreground: 222.2 84% 4.9%;
+        --destructive: 0 84.2% 60.2%;
+        --destructive-foreground: 210 40% 98%;
+        --border: 214.3 31.8% 91.4%;
+        --input: 214.3 31.8% 91.4%;
+        --ring: 221.2 83.2% 53.3%;
+        --radius: 0.75rem;
     }
 }
 
-/* Cyberpunk Color Classes */
-.bg-cyber-primary { background-color: var(--cyber-primary); }
-.bg-cyber-secondary { background-color: var(--cyber-secondary); }
-.bg-cyber-accent { background-color: var(--cyber-accent); }
-.bg-cyber-dark { background-color: var(--cyber-dark); }
-.bg-cyber-dark-light { background-color: var(--cyber-dark-light); }
-.bg-cyber-dark-accent { background-color: var(--cyber-dark-accent); }
+/* Glassmorphic Color Classes */
+.bg-glass-primary { background: var(--glass-bg-primary); }
+.bg-glass-secondary { background: var(--glass-bg-secondary); }
+.bg-glass-card { background: var(--glass-bg-card); }
 
-.text-cyber-primary { color: var(--cyber-primary); }
-.text-cyber-secondary { color: var(--cyber-secondary); }
-.text-cyber-accent { color: var(--cyber-accent); }
-.text-cyber-purple { color: var(--cyber-purple); }
-.text-cyber-blue { color: var(--cyber-blue); }
-.text-cyber-pink { color: var(--cyber-pink); }
-.text-cyber-yellow { color: var(--cyber-yellow); }
+.text-glass-primary { color: var(--glass-text-primary); }
+.text-glass-secondary { color: var(--glass-text-secondary); }
+.text-glass-light { color: var(--glass-text-light); }
+.text-glass-muted { color: var(--glass-text-muted); }
 
-.border-cyber-primary { border-color: var(--cyber-primary); }
-.border-cyber-secondary { border-color: var(--cyber-secondary); }
-.border-cyber-accent { border-color: var(--cyber-accent); }
+.border-glass { border-color: var(--glass-border); }
+.border-glass-light { border-color: var(--glass-border-light); }
 
-/* Glow Effects */
-.glow-primary { box-shadow: var(--glow-primary); }
-.glow-secondary { box-shadow: var(--glow-secondary); }
-.glow-accent { box-shadow: var(--glow-accent); }
+/* Glass Effect Classes */
+.glass-card {
+  background: var(--glass-bg-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+}
 
-.text-glow-primary { text-shadow: 0 0 10px var(--cyber-primary); }
-.text-glow-secondary { text-shadow: 0 0 10px var(--cyber-secondary); }
-.text-glow-accent { text-shadow: 0 0 10px var(--cyber-accent); }
+.glass-nav {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 16px rgba(31, 38, 135, 0.1);
+}
 
-/* Cyberpunk Typography */
-.font-cyber { font-family: 'Orbitron', monospace; }
+.glass-button {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.glass-button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(31, 38, 135, 0.2);
+}
+
+.glass-button-primary {
+  background: linear-gradient(135deg, var(--glass-accent), var(--glass-blue));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.glass-button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(99, 102, 241, 0.3);
+}
+
+/* Typography */
+.font-glass { font-family: 'Poppins', sans-serif; }
 
 /* Custom Animations */
 @keyframes float {
@@ -109,19 +140,18 @@ code {
   50% { transform: translateY(-20px); }
 }
 
-@keyframes pulse-glow {
+@keyframes gentle-pulse {
   0%, 100% { 
-    box-shadow: 0 0 20px var(--cyber-primary), 0 0 40px var(--cyber-primary);
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
   }
   50% { 
-    box-shadow: 0 0 40px var(--cyber-primary), 0 0 80px var(--cyber-primary);
+    box-shadow: 0 0 30px rgba(99, 102, 241, 0.5);
   }
 }
 
-@keyframes neon-flicker {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.8; }
-  75% { opacity: 0.9; }
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
 }
 
 @keyframes gradient-shift {
@@ -129,28 +159,28 @@ code {
   50% { background-position: 100% 50%; }
 }
 
-@keyframes cyber-scan {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(100vw); }
-}
-
-@keyframes matrix-rain {
-  0% { transform: translateY(-100vh); opacity: 0; }
-  10% { opacity: 1; }
-  90% { opacity: 1; }
-  100% { transform: translateY(100vh); opacity: 0; }
+@keyframes glass-breathe {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
 }
 
 .animate-float {
   animation: float 4s ease-in-out infinite;
 }
 
-.animate-pulse-glow {
-  animation: pulse-glow 2s ease-in-out infinite;
+.animate-gentle-pulse {
+  animation: gentle-pulse 3s ease-in-out infinite;
 }
 
-.animate-neon-flicker {
-  animation: neon-flicker 3s ease-in-out infinite;
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
 }
 
 .animate-gradient {
@@ -158,33 +188,8 @@ code {
   animation: gradient-shift 4s ease infinite;
 }
 
-.animate-cyber-scan {
-  animation: cyber-scan 3s linear infinite;
-}
-
-.animate-matrix-rain {
-  animation: matrix-rain 4s linear infinite;
-}
-
-/* Cyberpunk Grid Pattern */
-.cyber-grid {
-  background-image: 
-    linear-gradient(rgba(0, 212, 255, 0.1) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 212, 255, 0.1) 1px, transparent 1px);
-  background-size: 50px 50px;
-}
-
-/* Glass Morphism Effects */
-.glass-cyber {
-  background: rgba(0, 212, 255, 0.05);
-  backdrop-filter: blur(16px);
-  border: 1px solid rgba(0, 212, 255, 0.2);
-}
-
-.glass-card-cyber {
-  background: rgba(26, 26, 46, 0.8);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(0, 212, 255, 0.3);
+.animate-glass-breathe {
+  animation: glass-breathe 4s ease-in-out infinite;
 }
 
 /* Parallax Effects */
@@ -193,96 +198,66 @@ code {
   will-change: transform;
 }
 
+/* Glass Pattern Background */
+.glass-pattern {
+  background-image: 
+    radial-gradient(circle at 1px 1px, rgba(255,255,255,0.15) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 12px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--cyber-dark);
-  border: 1px solid var(--cyber-primary);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, var(--cyber-primary), var(--cyber-secondary));
+  background: linear-gradient(180deg, var(--glass-accent), var(--glass-purple));
   border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: content-box;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, var(--cyber-secondary), var(--cyber-primary));
+  background: linear-gradient(180deg, var(--glass-purple), var(--glass-pink));
 }
 
 /* Text Selection */
 ::selection {
-  background: var(--cyber-primary);
-  color: var(--cyber-dark);
+  background: var(--glass-accent);
+  color: white;
 }
 
-/* Cyberpunk Button Styles */
-.btn-cyber {
-  position: relative;
-  background: linear-gradient(45deg, var(--cyber-primary), var(--cyber-secondary));
-  border: 2px solid var(--cyber-primary);
-  color: var(--cyber-dark);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  overflow: hidden;
-  transition: all 0.3s ease;
-}
-
-.btn-cyber:before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-  transition: left 0.5s;
-}
-
-.btn-cyber:hover:before {
-  left: 100%;
-}
-
-.btn-cyber:hover {
-  box-shadow: 
-    0 0 20px var(--cyber-primary),
-    0 0 40px var(--cyber-primary),
-    inset 0 0 20px rgba(0, 212, 255, 0.1);
-}
-
-/* Neon Line Effects */
-.neon-line {
-  position: relative;
-  overflow: hidden;
-}
-
-.neon-line:after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--cyber-primary), var(--cyber-secondary), var(--cyber-accent));
-  animation: cyber-scan 2s linear infinite;
-}
-
-/* Holographic Effects */
-.holographic {
-  background: linear-gradient(
-    45deg,
-    var(--cyber-primary) 0%,
-    var(--cyber-secondary) 25%,
-    var(--cyber-accent) 50%,
-    var(--cyber-purple) 75%,
-    var(--cyber-primary) 100%
-  );
-  background-size: 400% 400%;
-  animation: gradient-shift 3s ease infinite;
+/* Gradient Text Effects */
+.gradient-text {
+  background: linear-gradient(135deg, var(--glass-accent), var(--glass-purple), var(--glass-pink));
+  background-size: 200% 200%;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  animation: gradient-shift 3s ease infinite;
+}
+
+/* Soft Glow Effects */
+.soft-glow {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+}
+
+.soft-glow:hover {
+  box-shadow: 0 0 30px rgba(99, 102, 241, 0.5);
+}
+
+/* Glass Morphism Hover Effects */
+.glass-hover {
+  transition: all 0.3s ease;
+}
+
+.glass-hover:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(31, 38, 135, 0.2);
 }

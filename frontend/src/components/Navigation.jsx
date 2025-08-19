@@ -24,7 +24,7 @@ const Navigation = () => {
   return (
     <nav className={`fixed top-0 w-full z-50 transition-all duration-500 ${
       isScrolled 
-        ? "glass-cyber border-b border-cyber-primary/30" 
+        ? "glass-nav border-b border-white/20" 
         : "bg-transparent"
     }`}>
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -32,11 +32,11 @@ const Navigation = () => {
           {/* Logo */}
           <div className="flex items-center space-x-3">
             <div className="relative">
-              <Smartphone className="h-8 w-8 text-cyber-primary transform rotate-12 transition-transform duration-300 hover:rotate-0 animate-neon-flicker" />
-              <div className="absolute inset-0 bg-cyber-primary/20 rounded-full blur-lg scale-150 opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
+              <Smartphone className="h-8 w-8 text-indigo-600 transform rotate-12 transition-transform duration-300 hover:rotate-0 animate-glass-breathe" />
+              <div className="absolute inset-0 bg-indigo-400/20 rounded-full blur-lg scale-150 opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
             </div>
-            <span className="text-2xl font-bold text-white font-cyber tracking-wider">
-              <span className="text-cyber-primary">O</span>KAMI
+            <span className="text-2xl font-bold text-glass-primary font-glass tracking-wider">
+              <span className="text-indigo-600">O</span>KAMI
             </span>
           </div>
 
@@ -46,13 +46,13 @@ const Navigation = () => {
               <a
                 key={item.name}
                 href={item.href}
-                className="text-cyber-text-secondary hover:text-cyber-primary transition-colors duration-300 font-medium relative group"
+                className="text-glass-secondary hover:text-indigo-600 transition-colors duration-300 font-medium relative group font-glass"
               >
                 {item.name}
-                <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-cyber-primary to-cyber-secondary group-hover:w-full transition-all duration-300"></div>
+                <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-indigo-500 to-purple-500 group-hover:w-full transition-all duration-300"></div>
               </a>
             ))}
-            <Button className="btn-cyber px-6 py-2 rounded-lg transition-all duration-300 hover:scale-105 group">
+            <Button className="glass-button-primary px-6 py-2 rounded-xl transition-all duration-300 hover:scale-105 group font-glass">
               <Zap size={16} className="mr-2 group-hover:animate-pulse" />
               Order Now
             </Button>
@@ -64,7 +64,7 @@ const Navigation = () => {
               variant="ghost"
               size="sm"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-cyber-primary hover:bg-cyber-primary/10 border border-cyber-primary/30"
+              className="text-indigo-600 hover:bg-white/10 glass-button border border-white/20"
             >
               {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </Button>
@@ -74,19 +74,19 @@ const Navigation = () => {
 
       {/* Mobile Menu */}
       {isMenuOpen && (
-        <div className="md:hidden absolute top-16 left-0 right-0 glass-cyber border-b border-cyber-primary/30 shadow-lg">
+        <div className="md:hidden absolute top-16 left-0 right-0 glass-nav border-b border-white/20 shadow-lg">
           <div className="px-6 py-4 space-y-4">
             {navItems.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
-                className="block text-cyber-text-secondary hover:text-cyber-primary transition-colors duration-300 font-medium"
+                className="block text-glass-secondary hover:text-indigo-600 transition-colors duration-300 font-medium font-glass"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {item.name}
               </a>
             ))}
-            <Button className="w-full btn-cyber rounded-lg transition-all duration-300">
+            <Button className="w-full glass-button-primary rounded-xl transition-all duration-300 font-glass">
               <Zap size={16} className="mr-2" />
               Order Now
             </Button>
