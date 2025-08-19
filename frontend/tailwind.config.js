@@ -7,12 +7,18 @@ module.exports = {
   ],
   theme: {
   	extend: {
-  		borderRadius: {
-  			lg: 'var(--radius)',
-  			md: 'calc(var(--radius) - 2px)',
-  			sm: 'calc(var(--radius) - 4px)'
-  		},
   		colors: {
+  			// OKAMI Brand Colors
+  			'okami-accent': 'var(--okami-accent)',
+  			'okami-accent-light': 'var(--okami-accent-light)',
+  			'okami-dark': 'var(--okami-dark)',
+  			'okami-cream': 'var(--okami-cream)',
+  			'okami-text-light': 'var(--okami-text-light)',
+  			'okami-text-dark': 'var(--okami-text-dark)',
+  			'okami-text-subtle': 'var(--okami-text-subtle)',
+  			'okami-text-subtle-dark': 'var(--okami-text-subtle-dark)',
+  			
+  			// Shadcn Colors
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
@@ -54,6 +60,11 @@ module.exports = {
   				'5': 'hsl(var(--chart-5))'
   			}
   		},
+  		borderRadius: {
+  			lg: 'var(--radius)',
+  			md: 'calc(var(--radius) - 2px)',
+  			sm: 'calc(var(--radius) - 4px)'
+  		},
   		keyframes: {
   			'accordion-down': {
   				from: {
@@ -70,11 +81,24 @@ module.exports = {
   				to: {
   					height: '0'
   				}
+  			},
+  			'float': {
+  				'0%, 100%': { transform: 'translateY(0px)' },
+  				'50%': { transform: 'translateY(-10px)' }
+  			},
+  			'pulse-glow': {
+  				'0%, 100%': { boxShadow: '0 0 20px rgba(97, 82, 90, 0.3)' },
+  				'50%': { boxShadow: '0 0 40px rgba(97, 82, 90, 0.6)' }
   			}
   		},
   		animation: {
   			'accordion-down': 'accordion-down 0.2s ease-out',
-  			'accordion-up': 'accordion-up 0.2s ease-out'
+  			'accordion-up': 'accordion-up 0.2s ease-out',
+  			'float': 'float 3s ease-in-out infinite',
+  			'pulse-glow': 'pulse-glow 2s ease-in-out infinite'
+  		},
+  		backdropBlur: {
+  			'xs': '2px',
   		}
   	}
   },
