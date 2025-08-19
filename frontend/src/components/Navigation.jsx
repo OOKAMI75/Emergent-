@@ -32,11 +32,11 @@ const Navigation = () => {
           {/* Logo */}
           <div className="flex items-center space-x-3">
             <div className="relative">
-              <Smartphone className="h-8 w-8 text-indigo-600 transform rotate-12 transition-transform duration-300 hover:rotate-0 animate-glass-breathe" />
-              <div className="absolute inset-0 bg-indigo-400/20 rounded-full blur-lg scale-150 opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
+              <Smartphone className="h-8 w-8 text-red-600 transform rotate-12 transition-transform duration-300 hover:rotate-0 animate-glass-breathe" />
+              <div className="absolute inset-0 bg-red-400/20 rounded-full blur-lg scale-150 opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
             </div>
             <span className="text-2xl font-bold text-glass-primary font-glass tracking-wider">
-              <span className="text-indigo-600">O</span>KAMI
+              <span className="text-red-600">O</span>KAMI
             </span>
           </div>
 
@@ -46,10 +46,10 @@ const Navigation = () => {
               <a
                 key={item.name}
                 href={item.href}
-                className="text-glass-secondary hover:text-indigo-600 transition-colors duration-300 font-medium relative group font-glass"
+                className="text-glass-secondary hover:text-red-600 transition-colors duration-300 font-medium relative group font-glass"
               >
                 {item.name}
-                <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-indigo-500 to-purple-500 group-hover:w-full transition-all duration-300"></div>
+                <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-red-500 to-red-600 group-hover:w-full transition-all duration-300"></div>
               </a>
             ))}
             <Button className="glass-button-primary px-6 py-2 rounded-xl transition-all duration-300 hover:scale-105 group font-glass">
@@ -64,7 +64,7 @@ const Navigation = () => {
               variant="ghost"
               size="sm"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-indigo-600 hover:bg-white/10 glass-button border border-white/20"
+              className="text-red-600 hover:bg-white/10 glass-button border border-white/20"
             >
               {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </Button>
@@ -80,7 +80,7 @@ const Navigation = () => {
               <a
                 key={item.name}
                 href={item.href}
-                className="block text-glass-secondary hover:text-indigo-600 transition-colors duration-300 font-medium font-glass"
+                className="block text-glass-secondary hover:text-red-600 transition-colors duration-300 font-medium font-glass"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {item.name}
