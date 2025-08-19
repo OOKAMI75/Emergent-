@@ -8,7 +8,7 @@ import Footer from "./Footer";
 
 const HomePage = () => {
   return (
-    <div className="min-h-screen bg-cyber-dark text-white overflow-x-hidden">
+    <div className="min-h-screen bg-gradient-to-br from-gray-100 to-white text-glass-primary overflow-x-hidden">
       <Navigation />
       <HeroSection />
       <ProductShowcase />

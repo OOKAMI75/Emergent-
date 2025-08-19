@@ -45,12 +45,9 @@ const Footer = () => {
   ];
 
   return (
-    <footer ref={footerRef} className="bg-cyber-dark-light border-t border-cyber-primary/30 relative overflow-hidden">
-      {/* Cyber Grid Background */}
-      <div className="absolute inset-0 cyber-grid opacity-5"></div>
-      
-      {/* Top Scan Line */}
-      <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-cyber-primary to-transparent animate-cyber-scan"></div>
+    <footer ref={footerRef} className="bg-gradient-to-br from-gray-900/95 to-slate-900/95 backdrop-blur-xl border-t border-white/20 relative overflow-hidden">
+      {/* Glass Pattern Background */}
+      <div className="absolute inset-0 glass-pattern opacity-5"></div>
 
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         {/* Main Footer Content */}
@@ -59,16 +56,16 @@ const Footer = () => {
           <div className="lg:col-span-2 space-y-6">
             <div className="flex items-center space-x-3">
               <div className="relative">
-                <Smartphone className="h-8 w-8 text-cyber-primary animate-neon-flicker" />
-                <div className="absolute inset-0 bg-cyber-primary/20 rounded-full blur-lg"></div>
+                <Smartphone className="h-8 w-8 text-red-500 animate-glass-breathe" />
+                <div className="absolute inset-0 bg-red-400/20 rounded-full blur-lg"></div>
               </div>
-              <span className="text-2xl font-bold text-white font-cyber">
-                <span className="text-cyber-primary">O</span>KAMI
+              <span className="text-2xl font-bold text-white font-glass">
+                <span className="text-red-500">O</span>KAMI
               </span>
             </div>
-            <p className="text-cyber-text-secondary max-w-md leading-relaxed">
-              Experience the <span className="text-cyber-primary">next generation</span> of mobile 
-              technology with <span className="text-cyber-accent">OKAMI's</span> revolutionary smartphones.
+            <p className="text-gray-300 max-w-md leading-relaxed">
+              Experience the <span className="text-red-400">next generation</span> of mobile 
+              technology with <span className="text-gray-400">OKAMI's</span> revolutionary smartphones.
             </p>
             
             {/* Social Links */}
@@ -77,7 +74,7 @@ const Footer = () => {
                 <a
                   key={social.name}
                   href={social.href}
-                  className="w-12 h-12 glass-cyber rounded-full flex items-center justify-center text-cyber-primary hover:text-cyber-accent border border-cyber-primary/20 hover:border-cyber-primary/50 hover:scale-110 hover:glow-primary transition-all duration-300 group"
+                  className="w-12 h-12 glass-card rounded-full flex items-center justify-center text-red-400 hover:text-white border border-white/20 hover:border-white/50 hover:scale-110 soft-glow transition-all duration-300 group"
                   aria-label={social.name}
                 >
                   <social.icon size={18} className="group-hover:animate-pulse" />
@@ -89,19 +86,19 @@ const Footer = () => {
           {/* Footer Sections */}
           {footerSections.map((section, index) => (
             <div key={section.title} className="relative">
-              <h3 className="font-semibold mb-4 text-white font-cyber relative">
+              <h3 className="font-semibold mb-4 text-white font-glass relative">
                 {section.title.toUpperCase()}
-                <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-cyber-primary to-cyber-secondary group-hover:w-full transition-all duration-500"></div>
+                <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-red-500 to-gray-500 group-hover:w-full transition-all duration-500"></div>
               </h3>
               <ul className="space-y-3">
                 {section.links.map((link) => (
                   <li key={link}>
                     <a
                       href="#"
-                      className="text-cyber-text-secondary hover:text-cyber-primary transition-colors duration-300 text-sm relative group"
+                      className="text-gray-400 hover:text-red-400 transition-colors duration-300 text-sm relative group"
                     >
                       {link}
-                      <div className="absolute -bottom-0.5 left-0 w-0 h-px bg-cyber-primary group-hover:w-full transition-all duration-300"></div>
+                      <div className="absolute -bottom-0.5 left-0 w-0 h-px bg-red-400 group-hover:w-full transition-all duration-300"></div>
                     </a>
                   </li>
                 ))}
@@ -111,14 +108,14 @@ const Footer = () => {
         </div>
 
         {/* Newsletter Signup */}
-        <div className="py-8 border-t border-cyber-primary/20">
+        <div className="py-8 border-t border-white/20">
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>
-              <h3 className="text-xl font-bold mb-2 text-white font-cyber">
-                STAY <span className="text-cyber-primary">CONNECTED</span>
+              <h3 className="text-xl font-bold mb-2 text-white font-glass">
+                STAY <span className="text-red-400">CONNECTED</span>
               </h3>
-              <p className="text-cyber-text-secondary">
-                Get the latest news and <span className="text-cyber-accent">exclusive</span> offers from OKAMI.
+              <p className="text-gray-400">
+                Get the latest news and <span className="text-gray-300">exclusive</span> offers from OKAMI.
               </p>
             </div>
             <div className="flex gap-4">
@@ -126,11 +123,11 @@ const Footer = () => {
                 <input
                   type="email"
                   placeholder="Enter your email"
-                  className="w-full px-4 py-3 bg-cyber-dark-accent/50 border border-cyber-primary/30 rounded-lg text-white placeholder-cyber-text-secondary focus:outline-none focus:border-cyber-primary focus:glow-primary transition-all duration-300 backdrop-blur-sm"
+                  className="w-full px-4 py-3 glass-card border border-white/30 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-red-400 focus:soft-glow transition-all duration-300 backdrop-blur-sm"
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-cyber-primary/5 to-cyber-secondary/5 rounded-lg pointer-events-none"></div>
+                <div className="absolute inset-0 bg-gradient-to-r from-red-400/5 to-gray-400/5 rounded-lg pointer-events-none"></div>
               </div>
-              <button className="bg-gradient-to-r from-cyber-primary to-cyber-secondary hover:from-cyber-secondary hover:to-cyber-primary text-cyber-dark px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 hover:glow-primary font-cyber group">
+              <button className="glass-button-primary px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 soft-glow font-glass group">
                 <Send size={16} className="inline mr-2 group-hover:animate-pulse" />
                 SUBSCRIBE
               </button>
@@ -139,18 +136,18 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="py-6 border-t border-cyber-primary/20 flex flex-col md:flex-row justify-between items-center">
-          <p className="text-cyber-text-secondary text-sm font-cyber">
-            © {currentYear} OKAMI. <span className="text-cyber-primary">ALL RIGHTS RESERVED.</span>
+        <div className="py-6 border-t border-white/20 flex flex-col md:flex-row justify-between items-center">
+          <p className="text-gray-400 text-sm font-glass">
+            © {currentYear} OKAMI. <span className="text-red-400">ALL RIGHTS RESERVED.</span>
           </p>
-          <p className="text-cyber-text-secondary text-sm mt-4 md:mt-0 font-cyber">
-            <span className="text-cyber-accent">DESIGNED FOR THE FUTURE.</span> BUILT FOR TODAY.
+          <p className="text-gray-400 text-sm mt-4 md:mt-0 font-glass">
+            <span className="text-gray-300">DESIGNED FOR THE FUTURE.</span> BUILT FOR TODAY.
           </p>
         </div>
       </div>
 
       {/* Bottom Glow Effect */}
-      <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-96 h-1 bg-gradient-to-r from-transparent via-cyber-primary to-transparent blur-sm"></div>
+      <div className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-96 h-1 bg-gradient-to-r from-transparent via-red-400/60 to-transparent blur-sm"></div>
     </footer>
   );
 };
